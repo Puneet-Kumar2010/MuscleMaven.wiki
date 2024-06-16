@@ -4,7 +4,7 @@
 [Articles](https://musclemaven.onrender.com/articles)
 [Training](https://musclemaven.onrender.com/training)
 [Daily Exercises](https://musclemaven.onrender.com/daily-exercises)
-[Chatroom](hhttps://musclemaven.onrender.com/chat)
+[Chatroom](https://musclemaven.onrender.com/chat)
 
 ### Home
 #### Overview

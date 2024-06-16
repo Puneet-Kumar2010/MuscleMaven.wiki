@@ -1,10 +1,16 @@
 ## Table of Contents
 [Home](https://musclemaven.onrender.com/)
+
 [Privacy Policy](https://musclemaven.onrender.com/privacy-and-policies)
+
 [Articles](https://musclemaven.onrender.com/articles)
+
 [Training](https://musclemaven.onrender.com/training)
+
 [Daily Exercises](https://musclemaven.onrender.com/daily-exercises)
+
 [Chatroom](https://musclemaven.onrender.com/chat)
+
 
 ### Home
 #### Overview
